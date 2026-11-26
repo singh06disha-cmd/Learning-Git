@@ -1,0 +1,3 @@
+cd : it is used to change directory.
+ls : it returns all the items in directory.
+mkdir : used to crete folder.
